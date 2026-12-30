@@ -1,6 +1,5 @@
 package babbar_DSA_Series;
 
-import java.sql.SQLOutput;
 import java.util.Scanner;
 
 public class Java_Conditionals {
@@ -69,33 +68,51 @@ public class Java_Conditionals {
 //        6) Switch Statement
 //        ======================================================
 
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Enter Day Number");
-        int day = sc.nextInt();
+//        Scanner sc = new Scanner(System.in);
+//        System.out.println("Enter Day Number");
+//        int day = sc.nextInt();
+//
+//
+//        switch (day) {
+//            case 1:
+//                System.out.println("Monday");
+//                break;
+//            case 2:
+//                System.out.println("Tuesday");
+//                break;
+//            case 3:
+//                System.out.println("Wednesday");
+//                break;
+//            case 4:
+//                System.out.println("Thursday");
+//                break;
+//            case 5:
+//                System.out.println("Friday");
+//                break;
+//            case 6:
+//                System.out.println("Saturday");
+//                break;
+//            default:
+//                System.out.println("Sunday");
+//                break;
+//        }
 
+//        Input: number of problems solved
+//Output:
+//≥ 300 → Advanced
+//≥ 150 → Intermediate
+//else → Beginner
 
-        switch (day) {
-            case 1:
-                System.out.println("Monday");
-                break;
-            case 2:
-                System.out.println("Tuesday");
-                break;
-            case 3:
-                System.out.println("Wednesday");
-                break;
-            case 4:
-                System.out.println("Thursday");
-                break;
-            case 5:
-                System.out.println("Friday");
-                break;
-            case 6:
-                System.out.println("Saturday");
-                break;
-            default:
-                System.out.println("Sunday");
-                break;
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter Problem Solved Number");
+        int solvedProblems = scanner.nextInt();
+
+        if (solvedProblems >= 300){
+            System.out.println("Advance");
+        } else if (solvedProblems >= 150) {
+            System.out.println("Intermediate");
+        }else {
+            System.out.println("Beginner");
         }
 
 
